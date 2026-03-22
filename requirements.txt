@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+google-cloud-aiplatform
+google-adk
+pydantic
+numpy
+python-multipart
